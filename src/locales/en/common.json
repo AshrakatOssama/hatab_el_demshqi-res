@@ -1,0 +1,75 @@
+{
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "about": "About",
+    "branches": "Location",
+    "contact": "Contact"
+  },
+  "actions": {
+    "reserve": "Call to Order",
+    "orderNow": "Order Now",
+    "viewMenu": "View Menu"
+  },
+  "footer": {
+    "description": "Charcoal grilled chicken, flame-fired meals, fresh pastries, pizza, sandwiches, and family offers from Al-Hattab Al-Dimashqi.",
+    "links": "Explore",
+    "contact": "Contact",
+    "rights": "© {{year}} Al-Hattab Al-Dimashqi. All rights reserved."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Charcoal grill restaurant",
+      "title": "Al-Hattab Al-Dimashqi",
+      "description": "Roasted chicken over live fire, generous grill plates, hot pastries, and family meals served with the warmth of a neighborhood favorite."
+    },
+    "qr": {
+      "title": "Scan the Menu",
+      "description": "Open the digital menu instantly and browse meals, grills, pizza, sandwiches, and appetizers."
+    }
+  },
+  "menu": {
+    "popular": "Popular",
+    "featured": "Featured",
+    "categories": {
+      "all": "All Items",
+      "family_meals": "Family Meals",
+      "grills": "Grills",
+      "pizza": "Pizza",
+      "sandwiches": "Sandwiches",
+      "hot_appetizers": "Hot Appetizers",
+      "cold_appetizers": "Cold Appetizers",
+      "fatayer": "Fatayer",
+      "trays": "Trays"
+    }
+  },
+  "branches": {
+    "call": "Call Restaurant",
+    "directions": "Get Directions",
+    "openMaps": "Open in Google Maps"
+  },
+  "contact": {
+    "fields": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "subject": "Subject",
+      "message": "Message"
+    },
+    "validation": {
+      "name": "Please enter your name.",
+      "email": "Please enter your email.",
+      "emailInvalid": "Please enter a valid email address.",
+      "phone": "Please enter your phone number.",
+      "subject": "Please enter a subject.",
+      "message": "Please enter your message.",
+      "messageShort": "Message must be at least 12 characters."
+    },
+    "submit": "Send Message",
+    "sending": "Sending...",
+    "success": "Your message was sent successfully.",
+    "error": "Something went wrong. Please try again.",
+    "configError": "Email service is not configured yet.",
+    "spam": "Please wait a moment before sending another message."
+  }
+}

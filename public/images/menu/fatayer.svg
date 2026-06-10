@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" role="img" aria-label="Fatayer">
+  <rect width="900" height="675" fill="#fff1d6"/>
+  <g fill="#e8a24a" stroke="#8a4d24" stroke-width="10">
+    <path d="M210 390c80-180 230-180 310 0-84 54-216 54-310 0z"/>
+    <path d="M390 300c56-132 172-132 232 0-62 42-163 42-232 0z"/>
+    <path d="M290 488c46-95 134-95 184 0-52 34-130 34-184 0z"/>
+  </g>
+  <g stroke="#fff7e8" stroke-width="8" stroke-linecap="round" opacity=".8">
+    <path d="M284 377c68 21 132 20 196-2M443 293c43 14 86 14 130 0M328 484c35 11 70 11 105 0"/>
+  </g>
+  <text x="450" y="120" text-anchor="middle" font-family="Arial, sans-serif" font-size="52" font-weight="900" fill="#8a4d24">FATAYER</text>
+</svg>

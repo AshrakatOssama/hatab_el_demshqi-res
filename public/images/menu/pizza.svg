@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" role="img" aria-label="Pizza">
+  <rect width="900" height="675" fill="#2a211b"/>
+  <circle cx="450" cy="350" r="255" fill="#e0a13f"/>
+  <circle cx="450" cy="350" r="215" fill="#ffd36b"/>
+  <path d="M450 350 254 263a215 215 0 0 1 392 0z" fill="#f7b733"/>
+  <g fill="#d92d20">
+    <circle cx="365" cy="268" r="27"/><circle cx="529" cy="302" r="25"/><circle cx="414" cy="450" r="26"/><circle cx="575" cy="420" r="24"/><circle cx="318" cy="380" r="22"/>
+  </g>
+  <g fill="#fff7e8" opacity=".95">
+    <circle cx="443" cy="294" r="14"/><circle cx="492" cy="428" r="13"/><circle cx="360" cy="395" r="12"/>
+  </g>
+  <g fill="#5f8d3a">
+    <ellipse cx="500" cy="235" rx="18" ry="34" transform="rotate(35 500 235)"/>
+    <ellipse cx="395" cy="520" rx="16" ry="30" transform="rotate(-35 395 520)"/>
+  </g>
+</svg>

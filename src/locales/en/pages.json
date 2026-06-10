@@ -1,0 +1,181 @@
+{
+  "home": {
+    "seo": {
+      "title": "Charcoal Grilled Chicken and Family Meals",
+      "description": "Browse Al-Hattab Al-Dimashqi's bilingual restaurant website for charcoal grilled chicken, grills, pizza, sandwiches, appetizers, family meals, contact details, and Google Maps directions."
+    },
+    "stats": {
+      "guests": "Meals served",
+      "awards": "Menu sections",
+      "dishes": "Extracted menu items",
+      "branches": "Official location"
+    },
+    "featured": {
+      "eyebrow": "Best sellers",
+      "title": "Flame-Fired Favorites",
+      "description": "From charcoal chicken to mixed grill family meals, the menu is built around fire, freshness, and generous portions.",
+      "button": "Explore Full Menu"
+    },
+    "why": {
+      "eyebrow": "Why choose us",
+      "title": "A Better Everyday Grill Experience",
+      "description": "The website now reflects the real restaurant identity: fast ordering, warm visuals, clear categories, and food built around charcoal flavor.",
+      "items": [
+        {
+          "title": "Live-Fire Identity",
+          "description": "The refreshed logo, colors, and visual system preserve chicken, flames, wood, and Arabic character."
+        },
+        {
+          "title": "Clear Digital Menu",
+          "description": "Search, tabs, quick navigation, and price sorting make the extracted menu easier to browse."
+        },
+        {
+          "title": "Order-Friendly",
+          "description": "Phone, map, directions, QR menu, and contact form are always easy to reach."
+        }
+      ]
+    },
+    "categories": {
+      "eyebrow": "Featured categories",
+      "title": "Choose Your Craving",
+      "items": {
+        "grills": "Charcoal Grills",
+        "family_meals": "Family Meals",
+        "pizza": "Fresh Pizza",
+        "fatayer": "Hot Fatayer"
+      }
+    },
+    "testimonials": {
+      "eyebrow": "Customer notes",
+      "title": "Why Guests Come Back",
+      "items": [
+        {
+          "quote": "The grilled chicken has the smoky flavor you expect from a proper charcoal grill.",
+          "name": "Regular Guest",
+          "role": "Takeaway order"
+        },
+        {
+          "quote": "Family meals are generous, practical, and perfect when everyone wants something hot.",
+          "name": "Family Customer",
+          "role": "Weekend order"
+        },
+        {
+          "quote": "Fast service, clear menu, and the pastries arrive fresh from the oven.",
+          "name": "Local Customer",
+          "role": "Delivery order"
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "Ready to order",
+      "title": "Open the menu, choose your meal, and call the restaurant.",
+      "description": "Scan the QR code or browse the menu page to find grills, pizza, sandwiches, appetizers, and family offers.",
+      "button": "Contact the Restaurant"
+    }
+  },
+  "menu": {
+    "seo": {
+      "title": "Menu",
+      "description": "Search and filter Al-Hattab Al-Dimashqi's menu with family meals, charcoal grills, pizza, sandwiches, appetizers, fatayer, and trays."
+    },
+    "eyebrow": "Digital menu",
+    "title": "Real Restaurant Menu",
+    "description": "Menu items were transcribed from the provided restaurant menu image as best effort, with clear categories, food photos, search, tabs, and price sorting.",
+    "popular": "Popular item",
+    "featured": "Featured dish",
+    "recommended": "Recommended meal",
+    "quickNav": "Quick category navigation",
+    "search": "Search menu items",
+    "sort": {
+      "popular": "Popular first",
+      "featured": "Featured first",
+      "name": "Name",
+      "priceAsc": "Price low to high",
+      "priceDesc": "Price high to low"
+    },
+    "empty": {
+      "title": "No menu items found",
+      "description": "Try another category, search term, or sort option."
+    }
+  },
+  "about": {
+    "seo": {
+      "title": "About",
+      "description": "Learn about Al-Hattab Al-Dimashqi, a charcoal grill restaurant focused on roasted chicken, family meals, fresh pastries, and warm service."
+    },
+    "story": {
+      "eyebrow": "Our identity",
+      "title": "Built around fire, wood, and generous food.",
+      "description": "Al-Hattab Al-Dimashqi carries a simple promise: grilled food should be hot, smoky, generous, and easy to enjoy with family. The identity comes from roasted chicken over flames, a wooden sign, and the Arabic name guests remember.",
+      "imageAlt": "Charcoal grilled restaurant table"
+    },
+    "mission": {
+      "title": "Mission",
+      "description": "To serve satisfying grilled chicken, fresh baked items, and practical family meals with dependable quality."
+    },
+    "vision": {
+      "title": "Vision",
+      "description": "To become the go-to local restaurant for charcoal flavor, fast ordering, and generous everyday meals."
+    },
+    "values": {
+      "eyebrow": "Why choose us",
+      "title": "What Makes Al-Hattab Different",
+      "items": [
+        {
+          "title": "Charcoal Flavor",
+          "description": "The menu centers on roasted chicken and grill items with a distinct smoky character."
+        },
+        {
+          "title": "Family Value",
+          "description": "Family meals and mixed plates are designed for sharing without making ordering complicated."
+        },
+        {
+          "title": "Fresh Variety",
+          "description": "Grills, pizza, sandwiches, appetizers, pastries, and trays create options for every appetite."
+        }
+      ]
+    },
+    "chef": {
+      "eyebrow": "Kitchen focus",
+      "title": "A Practical Grill Kitchen",
+      "description": "The kitchen keeps the experience direct: grill over fire, bake fresh, serve quickly, and keep the menu easy to understand.",
+      "imageAlt": "Chef grilling chicken over charcoal"
+    },
+    "gallery": {
+      "eyebrow": "Food gallery",
+      "title": "From Fire to Table",
+      "alt": "Al-Hattab food gallery image {{index}}"
+    }
+  },
+  "branches": {
+    "seo": {
+      "title": "Location",
+      "description": "Find Al-Hattab Al-Dimashqi on Google Maps, call the restaurant, and get directions."
+    },
+    "eyebrow": "Find us",
+    "title": "Restaurant Location",
+    "description": "Use the official Google Maps link for directions, opening the location, or calling the restaurant directly."
+  },
+  "contact": {
+    "seo": {
+      "title": "Contact",
+      "description": "Contact Al-Hattab Al-Dimashqi for orders, delivery, directions, and restaurant inquiries."
+    },
+    "eyebrow": "Orders and directions",
+    "title": "Contact Al-Hattab Al-Dimashqi",
+    "description": "Call the restaurant, open the map, or send a message using the contact form.",
+    "infoTitle": "Restaurant Contact",
+    "directions": "Get Directions",
+    "openMaps": "Open in Google Maps",
+    "mapTitle": "Al-Hattab Al-Dimashqi map"
+  },
+  "notFound": {
+    "seo": {
+      "title": "Page Not Found",
+      "description": "The page you requested could not be found."
+    },
+    "title": "This page is not on the grill",
+    "description": "The route may have changed, or the link may be incorrect. Return home to continue browsing Al-Hattab Al-Dimashqi.",
+    "button": "Back Home"
+  }
+}

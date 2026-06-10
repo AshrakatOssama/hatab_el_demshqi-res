@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" role="img" aria-label="Sandwiches">
+  <rect width="900" height="675" fill="#f7e7d0"/>
+  <path d="M165 350c35-132 164-199 325-181 165 18 270 102 284 229 9 81-55 118-160 98l-335-64c-93-18-132-34-114-82z" fill="#d89648" stroke="#8a4d24" stroke-width="14"/>
+  <path d="M230 361c139 35 285 63 444 78" stroke="#fff7e8" stroke-width="52" stroke-linecap="round"/>
+  <path d="M235 365c140 35 284 63 440 77" stroke="#6b8f3a" stroke-width="30" stroke-linecap="round"/>
+  <path d="M238 392c137 33 278 60 425 74" stroke="#d63d20" stroke-width="24" stroke-linecap="round"/>
+  <g fill="#fff7e8">
+    <circle cx="302" cy="239" r="9"/><circle cx="384" cy="220" r="8"/><circle cx="472" cy="229" r="9"/><circle cx="558" cy="257" r="8"/>
+  </g>
+  <text x="450" y="590" text-anchor="middle" font-family="Arial, sans-serif" font-size="46" font-weight="900" fill="#8a4d24">SANDWICHES</text>
+</svg>

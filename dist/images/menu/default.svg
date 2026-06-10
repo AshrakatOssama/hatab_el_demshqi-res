@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" role="img" aria-label="Restaurant dish">
+  <rect width="900" height="675" fill="#17110d"/>
+  <circle cx="450" cy="345" r="240" fill="#fff7e8"/>
+  <circle cx="450" cy="345" r="165" fill="#f59e0b"/>
+  <path d="M318 425c70 45 196 45 264 0" stroke="#e53920" stroke-width="30" stroke-linecap="round" fill="none"/>
+  <text x="450" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="900" fill="#f59e0b">AL-HATTAB AL-DIMASHQI</text>
+</svg>

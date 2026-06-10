@@ -1,0 +1,16 @@
+[
+  {
+    "name": { "en": "Al-Hattab Al-Dimashqi", "ar": "الحطاب الدمشقي" },
+    "address": {
+      "en": "Al-Hattab Al-Dimashqi Restaurant location on Google Maps",
+      "ar": "موقع مطعم الحطاب الدمشقي على خرائط Google"
+    },
+    "phone": "0590004306",
+    "openingHours": {
+      "en": "Daily for dine-in, takeaway, and delivery",
+      "ar": "يوميا للطلبات داخل المطعم والتيك أواي والتوصيل"
+    },
+    "mapUrl": "https://maps.app.goo.gl/xo95Z94tMqbA64Gs5?g_st=ic",
+    "mapEmbedUrl": "https://www.google.com/maps?q=%D8%A7%D9%84%D8%AD%D8%B7%D8%A7%D8%A8%20%D8%A7%D9%84%D9%85%D8%B4%D9%88%D9%8A&output=embed"
+  }
+]
